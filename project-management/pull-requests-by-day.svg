@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="460" viewBox="0 0 1000 460">
+<title>Daily Pull Requests</title>
+<rect width="100%" height="100%" fill="white"/>
+<text x="500.0" y="28" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold">Daily Pull Requests</text>
+<line x1="70" y1="395.0" x2="970" y2="395.0" stroke="#ddd"/>
+<text x="60" y="399.0" text-anchor="end" font-family="sans-serif" font-size="12">0</text>
+<line x1="70" y1="327.0" x2="970" y2="327.0" stroke="#ddd"/>
+<text x="60" y="331.0" text-anchor="end" font-family="sans-serif" font-size="12">3</text>
+<line x1="70" y1="259.0" x2="970" y2="259.0" stroke="#ddd"/>
+<text x="60" y="263.0" text-anchor="end" font-family="sans-serif" font-size="12">6</text>
+<line x1="70" y1="191.0" x2="970" y2="191.0" stroke="#ddd"/>
+<text x="60" y="195.0" text-anchor="end" font-family="sans-serif" font-size="12">9</text>
+<line x1="70" y1="123.0" x2="970" y2="123.0" stroke="#ddd"/>
+<text x="60" y="127.0" text-anchor="end" font-family="sans-serif" font-size="12">12</text>
+<line x1="70" y1="55.0" x2="970" y2="55.0" stroke="#ddd"/>
+<text x="60" y="59.0" text-anchor="end" font-family="sans-serif" font-size="12">15</text>
+<line x1="70" y1="55" x2="70" y2="395" stroke="#333"/>
+<line x1="70" y1="395" x2="970" y2="395" stroke="#333"/>
+<text x="70.0" y="418" text-anchor="middle" font-family="sans-serif" font-size="11" transform="rotate(-35 70.0,418)">2026-09-15</text>
+<text x="134.3" y="418" text-anchor="middle" font-family="sans-serif" font-size="11" transform="rotate(-35 134.3,418)">2026-09-18</text>
+<text x="198.6" y="418" text-anchor="middle" font-family="sans-serif" font-size="11" transform="rotate(-35 198.6,418)">2026-09-21</text>
+<text x="262.9" y="418" text-anchor="middle" font-family="sans-serif" font-size="11" transform="rotate(-35 262.9,418)">2026-09-22</text>
+<text x="327.1" y="418" text-anchor="middle" font-family="sans-serif" font-size="11" transform="rotate(-35 327.1,418)">2026-09-23</text>
+<text x="391.4" y="418" text-anchor="middle" font-family="sans-serif" font-size="11" transform="rotate(-35 391.4,418)">2026-09-25</text>
+<text x="455.7" y="418" text-anchor="middle" font-family="sans-serif" font-size="11" transform="rotate(-35 455.7,418)">2026-09-30</text>
+<text x="520.0" y="418" text-anchor="middle" font-family="sans-serif" font-size="11" transform="rotate(-35 520.0,418)">2026-10-02</text>
+<text x="584.3" y="418" text-anchor="middle" font-family="sans-serif" font-size="11" transform="rotate(-35 584.3,418)">2026-10-03</text>
+<text x="648.6" y="418" text-anchor="middle" font-family="sans-serif" font-size="11" transform="rotate(-35 648.6,418)">2026-10-04</text>
+<text x="712.9" y="418" text-anchor="middle" font-family="sans-serif" font-size="11" transform="rotate(-35 712.9,418)">2026-10-06</text>
+<text x="777.1" y="418" text-anchor="middle" font-family="sans-serif" font-size="11" transform="rotate(-35 777.1,418)">2026-10-08</text>
+<text x="841.4" y="418" text-anchor="middle" font-family="sans-serif" font-size="11" transform="rotate(-35 841.4,418)">2026-10-16</text>
+<text x="905.7" y="418" text-anchor="middle" font-family="sans-serif" font-size="11" transform="rotate(-35 905.7,418)">2026-10-18</text>
+<text x="970.0" y="418" text-anchor="middle" font-family="sans-serif" font-size="11" transform="rotate(-35 970.0,418)">2026-10-19</text>
+<polyline points="70.0,327.0 134.3,349.7 198.6,395.0 262.9,372.3 327.1,395.0 391.4,372.3 455.7,327.0 520.0,327.0 584.3,349.7 648.6,349.7 712.9,395.0 777.1,304.3 841.4,327.0 905.7,395.0 970.0,372.3" fill="none" stroke="#1f77b4" stroke-width="2.5"/>
+<line x1="750" y1="33" x2="770" y2="33" stroke="#1f77b4" stroke-width="3"/>
+<text x="775" y="37" font-family="sans-serif" font-size="12">kkitagaw</text>
+<polyline points="70.0,395.0 134.3,372.3 198.6,327.0 262.9,395.0 327.1,327.0 391.4,372.3 455.7,349.7 520.0,145.7 584.3,372.3 648.6,349.7 712.9,349.7 777.1,395.0 841.4,395.0 905.7,372.3 970.0,236.3" fill="none" stroke="#ff7f0e" stroke-width="2.5"/>
+<line x1="825" y1="33" x2="845" y2="33" stroke="#ff7f0e" stroke-width="3"/>
+<text x="850" y="37" font-family="sans-serif" font-size="12">komatsuk</text>
+<polyline points="70.0,395.0 134.3,395.0 198.6,395.0 262.9,395.0 327.1,395.0 391.4,395.0 455.7,395.0 520.0,395.0 584.3,395.0 648.6,395.0 712.9,395.0 777.1,395.0 841.4,395.0 905.7,395.0 970.0,395.0" fill="none" stroke="#2ca02c" stroke-width="2.5"/>
+<line x1="900" y1="33" x2="920" y2="33" stroke="#2ca02c" stroke-width="3"/>
+<text x="925" y="37" font-family="sans-serif" font-size="12">Total</text>
+</svg>

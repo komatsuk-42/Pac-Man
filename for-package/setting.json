@@ -1,0 +1,107 @@
+{
+    "highscore_filename": "highscore.json",
+    "lives": 5,
+    "screen_mode": 0,
+    "levels": [
+        {
+            "width": 10,
+            "height": 10,
+            "pacgum": 30,
+            "points_per_pacgum": 10,
+            "points_per_super_pacgum": 50,
+            "points_per_ghosts": 200,
+            "seed": 42,
+            "level_max_time": 45
+        },
+        {
+            "width": 12,
+            "height": 12,
+            "pacgum": 40,
+            "points_per_pacgum": 10,
+            "points_per_super_pacgum": 50,
+            "points_per_ghosts": 200,
+            "seed": 43,
+            "level_max_time": 55
+        },
+        {
+            "width": 14,
+            "height": 14,
+            "pacgum": 50,
+            "points_per_pacgum": 10,
+            "points_per_super_pacgum": 50,
+            "points_per_ghosts": 200,
+            "seed": 44,
+            "level_max_time": 65
+        },
+        {
+            "width": 15,
+            "height": 15,
+            "pacgum": 60,
+            "points_per_pacgum": 10,
+            "points_per_super_pacgum": 50,
+            "points_per_ghosts": 200,
+            "seed": 45,
+            "level_max_time": 75
+        },
+        {
+            "width": 16,
+            "height": 16,
+            "pacgum": 70,
+            "points_per_pacgum": 10,
+            "points_per_super_pacgum": 50,
+            "points_per_ghosts": 200,
+            "seed": 46,
+            "level_max_time": 85
+        },
+        {
+            "width": 18,
+            "height": 18,
+            "pacgum": 85,
+            "points_per_pacgum": 10,
+            "points_per_super_pacgum": 50,
+            "points_per_ghosts": 200,
+            "seed": 47,
+            "level_max_time": 100
+        },
+        {
+            "width": 20,
+            "height": 20,
+            "pacgum": 100,
+            "points_per_pacgum": 10,
+            "points_per_super_pacgum": 50,
+            "points_per_ghosts": 200,
+            "seed": 48,
+            "level_max_time": 120
+        },
+        {
+            "width": 14,
+            "height": 14,
+            "pacgum": 55,
+            "points_per_pacgum": 10,
+            "points_per_super_pacgum": 50,
+            "points_per_ghosts": 200,
+            "seed": 49,
+            "level_max_time": 70
+        },
+        {
+            "width": 18,
+            "height": 18,
+            "pacgum": 90,
+            "points_per_pacgum": 10,
+            "points_per_super_pacgum": 50,
+            "points_per_ghosts": 200,
+            "seed": 50,
+            "level_max_time": 105
+        },
+        {
+            "width": 20,
+            "height": 20,
+            "pacgum": 110,
+            "points_per_pacgum": 10,
+            "points_per_super_pacgum": 50,
+            "points_per_ghosts": 200,
+            "seed": 51,
+            "level_max_time": 130
+        }
+    ]
+}
